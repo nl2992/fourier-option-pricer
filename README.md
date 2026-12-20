@@ -404,8 +404,6 @@ foureng started in 2026 as a project on Fourier methods for European options and
 
 <div align="center">
 
-<a href="https://star-history.com/#nl2992/fourier-option-pricer&Date"><img src="https://api.star-history.com/svg?repos=nl2992/fourier-option-pricer&type=Date" alt="Star history" width="70%"></a>
-
 <sub>Released under the <a href="https://github.com/nl2992/fourier-option-pricer/blob/main/LICENSE">MIT License</a>.</sub>
 
 </div>
